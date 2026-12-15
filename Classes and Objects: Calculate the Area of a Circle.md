@@ -20,7 +20,7 @@ class cse:
       self.r=r
    def mech(self):
       return math.pi*self.r*self.r
-r=int(input("enter radius:")
+r=int(input("enter radius:"))
 obj=cse(r)
 print("area of circle: ",obj.mech())
 
@@ -28,7 +28,7 @@ print("area of circle: ",obj.mech())
 ## Output
 ```
 enter radius: 4
-area of circle: 50.24
+area of circle: 50.26
 ```
 
 ## Result
