@@ -23,5 +23,6 @@ print("Merged Dictionary:", merged_dict)
 ## Output
 Merged Dictionary: {'a':1, 'b':20,'c':3,'d':4}
 ## Result
-```The function successfully merges dict1 and dict2 into a new dictionary using ** unpacking, keeping all unique keys from both and updating "b" from 2 to 20 (from dict2).
+```
+The function successfully merges dict1 and dict2 into a new dictionary using ** unpacking, keeping all unique keys from both and updating "b" from 2 to 20 (from dict2).
 ```
